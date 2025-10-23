@@ -1,10 +1,10 @@
 
-DATA_DIR=/path/to/dataset
+DATA_DIR=/mnt/data/ImageNet100/
 
-torchrun --nproc_per_node=2 main.py \
+torchrun --nproc_per_node=4 main.py \
     --num-workers=16 \
-    --batch-size=256 \
-    --epochs=300 \
+    --batch-size=4 \
+    --epochs=100 \
     --dropout=0.0 \
     --drop-path=0.1 \
     --opt=adamw \
